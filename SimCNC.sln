@@ -1,0 +1,39 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio 2012
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MitCNC", "SimCNC\MitCNC.csproj", "{E0177C7E-B2D4-4F3C-B5C9-DB70734925FF}"
+	ProjectSection(ProjectDependencies) = postProject
+		{8B647044-F604-4268-9D6C-F422DC17E907} = {8B647044-F604-4268-9D6C-F422DC17E907}
+		{F4643EFC-DEF5-42FD-991F-363896A86CCC} = {F4643EFC-DEF5-42FD-991F-363896A86CCC}
+	EndProjectSection
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Common", "Common\Common.csproj", "{8B647044-F604-4268-9D6C-F422DC17E907}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EZSockets", "EZSockets\EZSockets.csproj", "{F4643EFC-DEF5-42FD-991F-363896A86CCC}"
+	ProjectSection(ProjectDependencies) = postProject
+		{8B647044-F604-4268-9D6C-F422DC17E907} = {8B647044-F604-4268-9D6C-F422DC17E907}
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{E0177C7E-B2D4-4F3C-B5C9-DB70734925FF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E0177C7E-B2D4-4F3C-B5C9-DB70734925FF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E0177C7E-B2D4-4F3C-B5C9-DB70734925FF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E0177C7E-B2D4-4F3C-B5C9-DB70734925FF}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8B647044-F604-4268-9D6C-F422DC17E907}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8B647044-F604-4268-9D6C-F422DC17E907}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8B647044-F604-4268-9D6C-F422DC17E907}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8B647044-F604-4268-9D6C-F422DC17E907}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F4643EFC-DEF5-42FD-991F-363896A86CCC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F4643EFC-DEF5-42FD-991F-363896A86CCC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F4643EFC-DEF5-42FD-991F-363896A86CCC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F4643EFC-DEF5-42FD-991F-363896A86CCC}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
